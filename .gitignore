@@ -1,0 +1,50 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Data — raw restricted data must NOT be committed
+data/raw/IFR_robots*.xlsx
+data/raw/ECLAC_*.xlsx
+data/raw/OECD_*.csv
+data/raw/UNESCO_*.csv
+data/raw/*.dta
+data/raw/*.sas7bdat
+
+# Processed data (large files — use Git LFS or share via link)
+data/processed/*.csv
+data/processed/*.parquet
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.pdf
+
+# Keep the manuscript PDF if explicitly added
+!manuscript/main.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
